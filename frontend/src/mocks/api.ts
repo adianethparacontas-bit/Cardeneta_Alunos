@@ -103,7 +103,7 @@ function tratarAlunos(params: URLSearchParams, method: string, body: Record<stri
     }
     const pagina = Math.max(1, Number(params.get("pagina") ?? 1));
     const limite = Math.min(50, Math.max(1, Number(params.get("limite") ?? 10)));
-    let result = alunos.filter((aluno) => {
+    const result = alunos.filter((aluno) => {
       const ocorrenciasAluno = ocorrenciasDoAluno(aluno.id);
       const filtroOcorrenciaAtivo = Boolean(filtros.tipoOcorrencia || filtros.gravidade || filtros.de || filtros.ate);
       const ocorrenciasCorrespondentes = ocorrenciasAluno.filter((item) =>
