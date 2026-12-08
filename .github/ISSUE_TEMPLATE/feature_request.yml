@@ -1,0 +1,28 @@
+name: Propor funcionalidade
+description: Sugerir uma nova funcionalidade para a Caderneta Digital
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: Que problema esta funcionalidade pretende resolver?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Descreve a funcionalidade desejada.
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceitação
+      description: Como saberemos que a funcionalidade está concluída?
+    validations:
+      required: true
